@@ -1,0 +1,19 @@
+### Documentos de Arquitectura
+* [Documento del Proyecto]()
+* [Modelo de Contexto](Modelo-Contexto)
+* [Diagrama de Componentes](Diagrama-Componentes)
+* [Diagrama de Despliegue](Diagrama-Despliegue)
+----------
+### Desarrollo del Proyecto
+* [Flujo de Trabajo](Flujo-de-Trabajo)
+* [Tablero Canvas](https://miro.com/app/board/o9J_l109mBQ=/)
+* [Roles Scrum](https://github.com/J3LopezL/XForce-27/projects/2)
+* [Product Backlog](https://xforce-27.atlassian.net/jira/software/projects/XM/boards/1/backlog)
+----------
+### Historias de Usuario
+* [Historias de Usuario](Historias-Usuario)
+* [Mapa de Historias de Usuario](https://github.com/J3LopezL/XForce-27/wiki/Mapa-de-Historias-de-Usuario)
+* [Historias de Usuario Sprint 1](Historias-Usuario-Sprint1)
+----------
+### Documentos transversales
+* [Aspectos Generales](Aspectos-Generales)
