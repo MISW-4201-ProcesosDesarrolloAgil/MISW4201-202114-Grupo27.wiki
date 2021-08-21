@@ -1,0 +1,8 @@
+- Las historias de usuario del product blacklog deben tener estimaciones en puntos.
+- Evidencia de la reunión de planning poker.
+- Diligenciar Formato calculo de velocidad del equipo
+- Estimación de las historias de usuario base y actividades transversales
+- Creación sprint1 en Jira
+- Listado de historias de usuario wiki proyecto para el sprint 1
+- Identificar y registrar los riesgos del proyecto
+- Definir las acciones previas y correctivas para los riesgos de alto impacto.
