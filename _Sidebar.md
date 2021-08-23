@@ -1,4 +1,5 @@
-### Documentos de Arquitectura
+### Estrategia de Arquitectura
+#### Arquitectura Inicial
 * [Documento del Proyecto]()
 * [Modelo de Contexto](Modelo-Contexto)
 * [Diagrama de Componentes](Diagrama-Componentes)
@@ -7,13 +8,16 @@
 ### Desarrollo del Proyecto
 * [Flujo de Trabajo](Flujo-de-Trabajo)
 * [Tablero Canvas](https://miro.com/app/board/o9J_l109mBQ=/)
-* [Roles Scrum](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo27/projects/1)
+* [Roles Scrum](https://github.com/J3LopezL/XForce-27/projects/2)
 * [Product Backlog](https://xforce-27.atlassian.net/jira/software/projects/XM/boards/1/backlog)
 ----------
 ### Historias de Usuario
 * [Historias de Usuario](Historias-Usuario)
-* [Mapa de Historias de Usuario](https://github.com/J3LopezL/XForce-27/wiki/Mapa-de-Historias-de-Usuario)
-* [Historias de Usuario Sprint 1](Historias-Usuario-Sprint1)
+* [Mapa de Historias de Usuario](https://miro.com/app/board/o9J_l12-lug=/)
 ----------
-### Documentos transversales
+### Arquitectura Sprint 1
+* [Historias de Usuario Sprint 1](Historias-Usuario-Sprint1)
+
+----------
+### Apuntes
 * [Aspectos Generales](Aspectos-Generales)
