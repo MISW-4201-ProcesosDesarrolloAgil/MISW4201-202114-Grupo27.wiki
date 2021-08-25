@@ -8,7 +8,7 @@
 ### Desarrollo del Proyecto
 * [Flujo de Trabajo](Flujo-de-Trabajo)
 * [Tablero Canvas](https://miro.com/app/board/o9J_l109mBQ=/)
-* [Roles Scrum](https://github.com/J3LopezL/XForce-27/projects/2)
+* [Roles Scrum](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo27/projects/1)
 * [Product Backlog](https://xforce-27.atlassian.net/jira/software/projects/XM/boards/1/backlog)
 ----------
 ### Historias de Usuario
