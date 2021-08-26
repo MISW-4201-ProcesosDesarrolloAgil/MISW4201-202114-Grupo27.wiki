@@ -1,18 +1,22 @@
 ## Historia de Usuario Detallada
-
+Autor:
 | Identificador | ME01 |
 |-----------------|----------------------|
 | Nombre | xxxxx |
 | Descripción | yyyyyy |
-| Criterios de Aceptación | zzzzzzzzzzz |
+| Criterios de aceptación | zzzzzzzzzzz |
 | Mockups |  |
-| Autor |  |
+
 
 ## Criterios para inspección de historia de usuario detallada
+Revisó:
 
 | Criterios | Descripción | Observaciones |
 |-----------|-------------|---------------|
-| Forma | Como, quisiera, para| se reconoce el usuario <br> se sabe que puede hacer el usuario. <br> se sabe para que le sirve al usuario.|
-| Completa |Cubre las funcionalidades solicitadas. | para los usuarios identificados. |
-| Consistente | No presenta contradicciones o inconsistencias. | esta bien redactada. |
-| Independiente | Se puede desarrollar por separado? | misma funcionalidad <br> dependencia de historias <br> No están contenidas entre ellas|
+| Completa |Cubre las funcionalidades solicitadas. | Están todos los datos de la funcionalidad. |
+| Consistente | No presenta contradicciones o inconsistencias. | Falta información .. |
+| Negociable | Es necesaria y deseable | aporta valor.|
+| Valiosa | Genera valor para el producto y usuarios.| |
+| Estimable | Se puede estimar el esfuerzo para su desarrollo. | |
+| Pequeña | No requiere más de dos días. | |
+| Comprobable | Se puede verificar que funciona. | |
