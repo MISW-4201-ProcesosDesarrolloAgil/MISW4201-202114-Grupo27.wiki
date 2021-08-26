@@ -1,5 +1,6 @@
 ## Historia de Usuario Detallada
-Autor:
+### Autor:
+
 | Identificador | LONIC-7 |
 |-----------------|----------------------|
 | Nombre |  |
@@ -7,9 +8,9 @@ Autor:
 | Criterios de aceptación | zzzzzzzzzzz |
 | Mockups |  |
 
-
+##
 ## Criterios para inspección de historia de usuario detallada
-Revisó:
+### Revisó:
 
 | Criterios | Descripción | Observaciones |
 |-----------|-------------|---------------|
