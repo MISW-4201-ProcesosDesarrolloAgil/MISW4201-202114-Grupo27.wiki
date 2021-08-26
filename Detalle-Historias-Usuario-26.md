@@ -1,11 +1,11 @@
 ## Historia de Usuario Detallada
 ### Autor:
 
-| Identificador | LONIC-7 |
+| Identificador | LONIC-26 |
 |-----------------|----------------------|
-| Nombre: |  |
-| Descripción: | yyyyyy |
-| Criterios de aceptación: | zzzzzzzzzzz |
+| Nombre: | Internacionalización |
+| Descripción: | Como usuario registrado de la aplicación quisiera que el contenido se pueda ver en español e inglés para compartirla con mis amigos que viven en otros países. |
+| Criterios de aceptación: | Las vistas utilizadas en la página se pueden ver el contenido en Español o Ingles. <br> La página utiliza el idioma Inglés o Español de acuerdo al idioma utilizado en el dispositivo. |
 | Mockups: |  |
 
 ##
