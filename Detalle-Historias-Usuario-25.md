@@ -1,7 +1,7 @@
 ## Historia de Usuario Detallada
 ### Autor:
 
-| Identificador | LONIC-7 |
+| Identificador | LONIC-25 |
 |-----------------|----------------------|
 | Nombre: | Utilizar Paleta de Colores. |
 | Descripción: | Como usuario registrado de la aplicación quisiera que utilizara su propia paleta de colores distintiva de la página para que sea recordada visualmente por los usuarios. |
