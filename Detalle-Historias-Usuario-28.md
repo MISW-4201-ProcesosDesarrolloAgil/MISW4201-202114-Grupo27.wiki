@@ -1,5 +1,5 @@
 ## Historia de Usuario Detallada
-### Autor:[J3LopezL](https://github.com/J3LopezL)
+### Autor: [J3LopezL](https://github.com/J3LopezL)
 
 | Identificador | LONIC-28 |
 |-----------------|----------------------|
