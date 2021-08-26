@@ -9,7 +9,7 @@
 | [LONIC-29](Detalle-Historias-Usuario-29) | Distribución de Página | Como usuario de la aplicación quisiera que la página tenga en la parte de arriba una cabecera, en seguida al lado izquierdo el menú y al lado derecho en contenido y en la parte de abajo un pie de página para que los usuarios vean bien organizada la información. | |
 | [LONIC-31](Detalle-Historias-Usuario-31) | Página de Créditos | Como usuario de la aplicación quisiera que tenga una hoja donde donde informe a los usuarios quienes somos y las políticas que tenemos para el uso de la aplicación y el manejo de la información. | |
 | [LONIC-32](Detalle-Historias-Usuario-32) | Menú | Como usuario registrado de la aplicación quisiera que la página tenga un menú para que los usuarios puedan navegar fácilmente en el sitio. | |
-
+| [LONIC-33](Detalle-Historias-Usuario-33) | Responsive | Como usuario registrado de la aplicación quisiera que  se vea bien en un computador, tablet o celular para que los usuarios la puedan disfrutarla en su dispositivo favorito. | |
 | [LONIC-7](Detalle-Historias-Usuario-7) | Compartir Álbum. | Como usuario registrado de la aplicación quiero compartir mis álbumes con los demás usuarios para que conozcan la música que me gusta. |  |
 | LONIC-8 | Compartir Canción. | Como usuario registrado de la aplicación quiero compartir mis canciones con los demás usuarios para que conozcan la música que me gusta. |  |
 | ME03 | Notificar Álbum Compartido. | Como usuario registrado de la aplicación quiero que me notifiquen cuándo me han compartido un álbum para mirarlo y comentarlo. |  |
