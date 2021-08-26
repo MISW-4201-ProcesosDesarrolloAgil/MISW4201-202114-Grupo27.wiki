@@ -5,8 +5,8 @@
 |-----------------|----------------------|
 | Nombre: | Internacionalización |
 | Descripción: | Como usuario registrado de la aplicación quisiera que la página se pueda ver en español e inglés para compartirla con mis amigos que viven en otros países. |
-| Criterios de aceptación: | Las vistas utilizadas en la página se pueden ver el contenido en Español o Ingles. <br> La página utiliza el idioma Inglés o Español de acuerdo al idioma utilizado en el dispositivo. |
-| Mockups: |  |
+| Criterios de aceptación: | Las vistas utilizadas en la página se puedan ver en Inglés o Español. <br> La página inicie en Inglés o Español de acuerdo al idioma utilizado en el dispositivo.<br> La traducción se debe aplicar a todos los ítem de la página. |
+| Mockups: | ![](https://github.com/J3LopezL/Imagenes/blob/main/lonic-27.png) |
 
 ##
 ## Criterios para inspección de historia de usuario detallada
