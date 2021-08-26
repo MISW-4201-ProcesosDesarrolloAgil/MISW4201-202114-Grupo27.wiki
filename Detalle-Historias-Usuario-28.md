@@ -1,0 +1,23 @@
+## Historia de Usuario Detallada
+### Autor:
+
+| Identificador | LONIC-28 |
+|-----------------|----------------------|
+| Nombre: | Banner |
+| Descripción: | Como usuario registrado de la aplicación quiero que tenga un banner que sirva para colocar información a los usuarios e invitarlos a utilizar el sitio. |
+| Criterios de aceptación: | Sección del encabezado de la página para compartir información. <br> La información cambia según la medida de tiempo acordada. <br> Se puede colocar texto e imágenes.|
+| Mockups: |  |
+
+##
+## Criterios para inspección de historia de usuario detallada
+### Revisó:
+
+| Criterios | Descripción | Observaciones |
+|-----------|-------------|---------------|
+| Completa |Cubre las funcionalidades solicitadas. | Están todos los datos de la funcionalidad. |
+| Consistente | No presenta contradicciones o inconsistencias. | Falta información .. |
+| Negociable | Es necesaria y deseable | aporta valor.|
+| Valiosa | Genera valor para el producto y usuarios.| |
+| Estimable | Se puede estimar el esfuerzo para su desarrollo. | |
+| Pequeña | No requiere más de dos días. | |
+| Comprobable | Se puede verificar que funciona. | |
