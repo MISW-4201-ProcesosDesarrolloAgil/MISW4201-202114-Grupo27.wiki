@@ -3,7 +3,7 @@
 | Identificador | Nombre| Descripción | Responsable| 
 |---------------|-------|-------------|------------|
 | [LONIC-25](Detalle-Historias-Usuario-25)| Usar Paleta de Colores. | Como usuario registrado de la aplicación quisiera que utilizara su propia paleta de colores distintiva de la página para que sea recordada visualmente por los usuarios. | Equipo Scrum |
-| [LONIC-26](Detalle-Historias-Usuario-26)| Internacionalización. | Como usuario registrado de la aplicación quisiera que el contenido se pueda ver en español e inglés para compartirla con mis amigos que viven en otros países. | Equipo Scrum |
+| [LONIC-26](Detalle-Historias-Usuario-26)| Internacionalización. | Como usuario registrado de la aplicación quisiera que la página se pueda ver en español e inglés para compartirla con mis amigos que viven en otros países. | Equipo Scrum |
 | [LONIC-7](Detalle-Historias-Usuario-7) | Compartir Álbum. | Como usuario registrado de la aplicación quiero compartir mis álbumes con los demás usuarios para que conozcan la música que me gusta. |  |
 | LONIC-8 | Compartir Canción. | Como usuario registrado de la aplicación quiero compartir mis canciones con los demás usuarios para que conozcan la música que me gusta. |  |
 | ME03 | Notificar Álbum Compartido. | Como usuario registrado de la aplicación quiero que me notifiquen cuándo me han compartido un álbum para mirarlo y comentarlo. |  |
