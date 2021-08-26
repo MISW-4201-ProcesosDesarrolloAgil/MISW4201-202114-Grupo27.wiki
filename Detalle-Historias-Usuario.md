@@ -1,8 +1,8 @@
 ## Historia de Usuario Detallada
 Autor:
-| Identificador | ME01 |
+| Identificador | LONIC-7 |
 |-----------------|----------------------|
-| Nombre | xxxxx |
+| Nombre |  |
 | Descripción | yyyyyy |
 | Criterios de aceptación | zzzzzzzzzzz |
 | Mockups |  |
