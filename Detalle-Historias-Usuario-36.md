@@ -3,9 +3,9 @@
 
 | Identificador | LONIC-36 |
 |-----------------|----------------------|
-| Nombre: |  |
-| Descripción: | yyyyyy |
-| Criterios de aceptación: | zzzzzzzzzzz |
+| Nombre: | Información del Usuario en el Encabezado |
+| Descripción: | Como usuario Autorizado de la Aplicación quisiera tener mi información del perfil en el encabezado de la página para ver la calificación que me han dado por los comentarios que he hecho. |
+| Criterios de aceptación: |* Al iniciar sesión se puede ver la información del perfil del usuario en el encabezado. <br> En la información del usuario se puede evidenciar la calificación obtenida por los comentarios que ha realizado. <br>* Los datos de la calificación se actualiza correctamente.  |
 | Mockups: |  |
 
 ##
