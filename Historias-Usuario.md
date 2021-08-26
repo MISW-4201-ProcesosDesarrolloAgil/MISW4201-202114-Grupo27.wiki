@@ -2,8 +2,8 @@
 
 | Identificador | Nombre| Descripción | Responsable| 
 |---------------|-------|-------------|------------|
-| [ME01](Detalle-Historias-Usuario) | Compartir Álbum. | Como usuario registrado de la aplicación quiero compartir mis álbumes con los demás usuarios para que conozcan la música que me gusta. |  |
-| ME02 | Compartir Canción. | Como usuario registrado de la aplicación quiero compartir mis canciones con los demás usuarios para que conozcan la música que me gusta. |  |
+| [LONIC-7](Detalle-Historias-Usuario-7) | Compartir Álbum. | Como usuario registrado de la aplicación quiero compartir mis álbumes con los demás usuarios para que conozcan la música que me gusta. |  |
+| LONIC-8 | Compartir Canción. | Como usuario registrado de la aplicación quiero compartir mis canciones con los demás usuarios para que conozcan la música que me gusta. |  |
 | ME03 | Notificar Álbum Compartido. | Como usuario registrado de la aplicación quiero que me notifiquen cuándo me han compartido un álbum para mirarlo y comentarlo. |  |
 | ME04 | Notificar Canción Compartida. | Como usuario registrado de la aplicación quiero que me notifiquen cuándo me han compartido una canción para poder escucharla y comentarla. |  |
 | ME05 | Comentar Álbum. | Como usuario registrado de la aplicación quiero poder comentar los álbumes para que conozcan mi opinión. |  |
