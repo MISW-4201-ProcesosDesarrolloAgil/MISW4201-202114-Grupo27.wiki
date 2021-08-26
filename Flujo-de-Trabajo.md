@@ -21,7 +21,7 @@ El presente es el flujo de trabajo para el desarrollo del proyecto lonic.
 |Release | Esta rama contiene el paquete de funcionalidades listas para ser entregadas al cliente, se pueden realizar ajustes menores a la funcionalidad, pruebas o documentación de código.   |
 |HotFix | Esta rama de mantenimiento o de corrección sirve para reparar rápidamente las publicaciones de producción.|
 |Desarrollo | En esta rama se integran los cambios desarrollados en cada feature. |
-|Features | Cada rama feature contiene la implementación de una funcionalidad o historia de usuario y se identifica mediante la sigla ME99. |
+|Features | Cada rama feature contiene la implementación de una funcionalidad o historia de usuario y se identifica mediante la sigla LONIC-xx.|
 
 ### Flujo
 ---
@@ -36,8 +36,8 @@ Indicar los acuerdos del equipo para uso de los repositorios y ramas. Incluir ac
 |Acción   |Quién   |Cuándo   |Dónde   |
 |---|---|---|---|
 |Crear Rama Feature. |Cada integrante del equipo. |Al iniciar el desarrollo de la Historia de Usuario. |Github y estación de trabajo. |
-|Desarrollo Historia de Usuario (HU). |Cada integrante del equipo. |Durante el desarrollo del Sprint. |En la estación de trabajo. |
-|Sincronizar rama Feauture. |Cada integrante del equipo. |Durante el desarrollo de la HU en Sprint. |Github / Estación de trabajo. |
+|Desarrollo Historia de Usuario. |Cada integrante del equipo. |Durante el desarrollo del Sprint. |En la estación de trabajo. |
+|Sincronizar rama Feauture. |Cada integrante del equipo. |Durante el desarrollo de la Historia de Usuario en Sprint. |Github / Estación de trabajo. |
 |Solicitud Pull Requests. |Cada integrante del equipo. |Al terminar el desarrollo de la Historia de Usuario. |GitHub. |
 |Crear Script Actions. |Equipo Scrum / Scrum Master. |Antes de integrar ramas Feature al Master. |GitHub Actions. |
 |Autorizar Pull requests. |Actions / Scrum Master. |Una vez verificados los requerimientos. |GitHub merge a la rama Master / Main. |
