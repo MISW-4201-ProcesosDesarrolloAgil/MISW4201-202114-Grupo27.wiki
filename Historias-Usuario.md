@@ -23,7 +23,7 @@
 
 | Criterios | Descripción | Observaciones |
 |-----------|-------------|---------------|
-| Forma | Como, quisiera, para| se reconoce el usuario <br> se sabe que puede hacer el usuario. <br> se sabe para que le sirve al usuario.|
-| Completa |Cubre las funcionalidades solicitadas. | para los usuarios identificados. |
-| Consistente | No presenta contradicciones o inconsistencias. | esta bien redactada. |
-| Independiente | Se puede desarrollar por separado? | misma funcionalidad <br> dependencia de historias <br> No están contenidas entre ellas|
+| Forma | Como, quisiera, para| se reconoce el usuario en la historia. <br> Se sabe que puede hacer el usuario. <br> Se sabe para que le sirve al usuario.|
+| Completa |Cubre las funcionalidades solicitadas. | Para los usuarios identificados. |
+| Consistente | No presenta contradicciones o inconsistencias. | Esta bien redactada. |
+| Independiente | Se puede desarrollar por separado. | No hay otra historia con la misma funcionalidad. <br> No dependen de otra historia.<br> No están contenida en otra historia.|
