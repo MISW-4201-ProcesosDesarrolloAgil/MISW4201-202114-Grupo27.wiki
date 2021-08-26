@@ -4,7 +4,7 @@
 | Identificador | LONIC-26 |
 |-----------------|----------------------|
 | Nombre: | Internacionalización |
-| Descripción: | Como usuario registrado de la aplicación quisiera que el contenido se pueda ver en español e inglés para compartirla con mis amigos que viven en otros países. |
+| Descripción: | Como usuario registrado de la aplicación quisiera que la página se pueda ver en español e inglés para compartirla con mis amigos que viven en otros países. |
 | Criterios de aceptación: | Las vistas utilizadas en la página se pueden ver el contenido en Español o Ingles. <br> La página utiliza el idioma Inglés o Español de acuerdo al idioma utilizado en el dispositivo. |
 | Mockups: |  |
 
