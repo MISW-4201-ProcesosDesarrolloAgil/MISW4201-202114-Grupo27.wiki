@@ -6,7 +6,7 @@
 | Nombre: | Responsive |
 | Descripción: | Como usuario registrado de la aplicación quisiera que  se vea bien en un computador, tablet o celular para que los usuarios la puedan disfrutarla en su dispositivo favorito. |
 | Criterios de aceptación: |* La página adapta el contenido para su visualización en dispositivos móviles (celulares, smart phone y tablets). <br>* La página adapta el contenido para ser utilizada en equipo de computo. |
-| Mockups: | ![](https://github.com/J3LopezL/Imagenes/blob/main/lonic-v), ![](https://github.com/J3LopezL/Imagenes/blob/main/lonic.png)|
+| Mockups: | ![](https://github.com/J3LopezL/Imagenes/blob/main/lonic-v)<br> ![](https://github.com/J3LopezL/Imagenes/blob/main/lonic.png)|
 
 ##
 ## Criterios para inspección de historia de usuario detallada
