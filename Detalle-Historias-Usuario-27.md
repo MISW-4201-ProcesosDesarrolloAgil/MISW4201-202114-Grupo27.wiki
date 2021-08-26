@@ -5,7 +5,7 @@
 |-----------------|----------------------|
 | Nombre: | Logo |
 | Descripción: | Como usuario registrado de la aplicación quisiera que la página tenga un logo que la identifique y genere recordación para que al verlo me recuerde la aplicación, mis canciones y amigos. |
-| Criterios de aceptación: | Tener una imagen que represente la aplicación. <br> La imagen debe estar en el icono de la aplicación. <br> La imagen debe estar en el encabezado de la aplicación. |
+| Criterios de aceptación: |* Tener una imagen que represente la aplicación. <br>* La imagen debe estar en el icono de la aplicación. <br>* La imagen debe estar en el encabezado de la aplicación. |
 | Mockups: | ![](https://github.com/J3LopezL/Imagenes/blob/main/Lonic.png) ![](https://github.com/J3LopezL/Imagenes/blob/main/Logo1.png)|
 
 ##
