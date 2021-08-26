@@ -3,10 +3,10 @@
 
 | Identificador | LONIC-7 |
 |-----------------|----------------------|
-| Nombre |  |
-| Descripción | yyyyyy |
-| Criterios de aceptación | zzzzzzzzzzz |
-| Mockups |  |
+| Nombre: | Utilizar paleta de colores. |
+| Descripción: | yyyyyy |
+| Criterios de aceptación: | zzzzzzzzzzz |
+| Mockups: |  |
 
 ##
 ## Criterios para inspección de historia de usuario detallada
