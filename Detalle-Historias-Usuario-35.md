@@ -3,9 +3,9 @@
 
 | Identificador | LONIC-35 |
 |-----------------|----------------------|
-| Nombre: |  |
-| Descripción: | yyyyyy |
-| Criterios de aceptación: | zzzzzzzzzzz |
+| Nombre: | Formatos |
+| Descripción: | Como usuario registrado de la aplicación quisiera que los formatos de fecha, hora, tablas y datos se vean bien presentados  para que los usuarios los puedan identificar correctamente los datos. |
+| Criterios de aceptación: |* Los campos de fecha están correctamente formateados. <br>* Los campos de horas están correctamente formateados. <br>* Las tablas tienen el estilo solicitado. <br>* Los estilos aplicados en las vistas se ajustan a lo solicitado.|
 | Mockups: |  |
 
 ##
