@@ -18,3 +18,12 @@
 | ME14 | Buscar Canción por Nombre. | Como usuario registrado de la aplicación quiero poder buscar el nombre de una canción para no tener que buscarlo en el listado de las canciones registradas. |  |
 | ME15 | Buscar Canción por Interprete. | Como usuario registrado de la aplicación quiero poder buscar las canciones según el interprete para obtener un listado de canciones que quiero. |  |
 | ME16 | Buscar Canción por Genero. | Como usuario registrado de la aplicación quiero poder buscar las canciones por genero  para la obtener para tener un listado de canciones específicas. |  |
+
+## Criterios para inspección de historia de usuario detallada
+
+| Criterios | Descripción | Observaciones |
+|-----------|-------------|---------------|
+| Forma | Como, quisiera, para| se reconoce el usuario <br> se sabe que puede hacer el usuario. <br> se sabe para que le sirve al usuario.|
+| Completa |Cubre las funcionalidades solicitadas. | para los usuarios identificados. |
+| Consistente | No presenta contradicciones o inconsistencias. | esta bien redactada. |
+| Independiente | Se puede desarrollar por separado? | misma funcionalidad <br> dependencia de historias <br> No están contenidas entre ellas|
