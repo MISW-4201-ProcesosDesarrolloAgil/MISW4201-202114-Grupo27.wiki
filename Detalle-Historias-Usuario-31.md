@@ -5,7 +5,7 @@
 |-----------------|----------------------|
 | Nombre: | Página de Créditos |
 | Descripción: | Como usuario de la aplicación quisiera que tenga una hoja donde donde informe a los usuarios quienes somos y las políticas que tenemos para el uso de la aplicación y el manejo de la información. |
-| Criterios de aceptación: |* Es una página estática con información relacionada sobre el sitio. <br>* La página puede contener audio, imagen, texto, etc. |
+| Criterios de aceptación: |* Es una página estática con información relacionada sobre el sitio. <br>* La pagina debe tener el encabezado y el pie de página.<br>* La página puede contener audio, imagen, texto, etc. |
 | Mockups: | ![](https://github.com/J3LopezL/Imagenes/blob/main/about.png) |
 
 ##
