@@ -5,7 +5,7 @@
 |-----------------|----------------------|
 | Nombre: | Compartir Álbum. |
 | Descripción: | Como usuario registrado quisiera que me permita compartir mis álbumes con determinados usuarios para que ellos puedan ver su información. |
-| Criterios de aceptación: |* El álbum es compartido con los usuarios listados. <br>* El usuario a quien se le compartió el álbum lo puede ver. <br>* El usuario a quien se le compartió el álbum tiene permiso.|
+| Criterios de aceptación: |* Como usuario registrado de la aplicación puede compartir álbumes a otros usuarios utilizando el nombre de la cuenta de correo electrónico. <br>* Como usuario registrado de la aplicación puede evidenciar el mensaje que le confirma que el álbum ha sido compartido. <br>* Como usuario registrado de la aplicación puede evidenciar el mensaje donde le informa de la ocurrencia de un error al no poder compartir el álbum. <br>* Como usuario no registrado en el sistema no puede compartir álbumes.|
 | Mockups: |  |
 
 ##
