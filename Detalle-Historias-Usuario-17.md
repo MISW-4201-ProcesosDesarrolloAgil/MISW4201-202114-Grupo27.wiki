@@ -5,7 +5,7 @@
 |-----------------|----------------------|
 | Nombre: | Buscar Álbum por Nombre. |
 | Descripción: | Como usuario registrado de la aplicación quisiera poder buscar el nombre de un álbum para no tener que revisar el listado de los álbumes registrados. |
-| Criterios de aceptación: |* Como usuario registrado en el sistema puedo hacer la búsqueda de los álbumes registrado por el nombre. <br>* Como usuario registrado en el sistema puedo hacer la búsqueda de los álbumes registrado por el nombre y los que además me han sido compartidos. <br>* Como usuario no registrado del sistema no tengo acceso a la búsqueda de álbumes por nombre.|
+| Criterios de aceptación: |* Como usuario registrado en el sistema puedo hacer la búsqueda de los álbumes registrado por el nombre. <br>* Como usuario registrado en el sistema puedo hacer la búsqueda de los álbumes registrado por el nombre e incluye los que me han sido compartidos. <br>* Como usuario no registrado del sistema no tengo acceso a la búsqueda de álbumes por nombre.|
 | Mockups: |  |
 
 ##
