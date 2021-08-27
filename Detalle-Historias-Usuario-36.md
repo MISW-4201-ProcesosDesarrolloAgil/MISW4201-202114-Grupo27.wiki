@@ -5,7 +5,7 @@
 |-----------------|----------------------|
 | Nombre: | Información del Usuario en el Encabezado |
 | Descripción: | Como usuario Autorizado de la Aplicación quisiera tener mi información del perfil en el encabezado de la página para ver la calificación que me han dado por los comentarios que he hecho. |
-| Criterios de aceptación: |* Al iniciar sesión se puede ver la información del perfil del usuario en el encabezado. <br>* En la información del usuario se puede evidenciar la calificación obtenida por los comentarios que ha realizado. <br>* Los datos de la calificación se actualiza correctamente.  |
+| Criterios de aceptación: |* Como usuario registrado del sistema puedo evidenciar mi información del perfil en el encabezado de la página. <br>* Como usuario registrado del sistema puedo observar evidenciar el valor de la calificación obtenida por los comentarios. <br>* Como usuario registrado del sistema puedo observar que la información del perfil se actualiza correctamente. <br>* Como usuario no registrado en el sistema no puedo observar datos específicos del perfil en el encabezado.|
 | Mockups: | ![](https://github.com/J3LopezL/Imagenes/blob/main/lonic-perfil.png) |
 
 ##
