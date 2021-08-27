@@ -5,7 +5,7 @@
 |-----------------|----------------------|
 | Nombre: | Banner |
 | Descripción: | Como usuario registrado de la aplicación quisiera que tenga un banner que sirva para colocar información a los usuarios e invitarlos a utilizar el sitio. |
-| Criterios de aceptación: |* Sección del encabezado de la página para compartir información. <br>* La información cambia según la medida de tiempo acordada. <br>* Se puede colocar texto e imágenes.|
+| Criterios de aceptación: |* Existe una sección del encabezado de la página para compartir información usada como banner. <br>* La información del banner cambia según la medida de tiempo acordada. <br>* Se puede colocar texto e imágenes en esta sección.|
 | Mockups: | ![](https://github.com/J3LopezL/Imagenes/blob/main/lonic-28.png) |
 
 ##
