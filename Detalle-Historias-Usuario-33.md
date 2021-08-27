@@ -5,7 +5,7 @@
 |-----------------|----------------------|
 | Nombre: | Responsive |
 | Descripción: | Como usuario registrado de la aplicación quisiera que  se vea bien en un computador, tablet o celular para que los usuarios la puedan disfrutarla en su dispositivo favorito. |
-| Criterios de aceptación: |* La página adapta el contenido para su visualización en dispositivos móviles (celulares, smart phone y tablets). <br>* La página adapta el contenido para ser utilizada en equipo de computo. |
+| Criterios de aceptación: |* La página adapta el contenido para su visualización en dispositivos móviles (celulares o smart phone). <br>* La página adapta el contenido para su visualización en dispositivos tipo tablet). <br>* La página adapta el contenido para ser utilizada en equipos de computo portátiles y de escritorio. <br>* La adaptación del tamaño de la página funciona en los principales navegadores comerciales (Chrome, FireFox, Safira, Edged)|
 | Mockups: | ![](https://github.com/J3LopezL/Imagenes/blob/main/lonic-v.png)<br> ![](https://github.com/J3LopezL/Imagenes/blob/main/lonic.png)|
 
 ##
