@@ -5,7 +5,7 @@
 |-----------------|----------------------|
 | Nombre: | Formatos |
 | Descripción: | Como usuario registrado de la aplicación quisiera que los formatos de fecha, hora, tablas y datos se vean bien presentados  para que los usuarios los puedan identificar correctamente los datos. |
-| Criterios de aceptación: |* Los campos de fecha están correctamente formateados. <br>* Los campos de horas están correctamente formateados. <br>* Las tablas tienen el estilo solicitado. <br>* Los estilos aplicados en las vistas se ajustan a lo solicitado.|
+| Criterios de aceptación: |* Como usuario registrado del sistema puedo observar que los campos de fecha están correctamente formateados. <br>* Como usuario registrado del sistema puedo observar que los campos de horas están correctamente formateados. <br>* Como usuario registrado del sistema puedo observar que las tablas tienen el estilo solicitado. <br>* Como usuario registrado del sistema puedo observar que los estilos aplicados en las vistas son estèticos y se ven bien.|
 | Mockups: | ![](https://github.com/J3LopezL/Imagenes/blob/main/Fecha.png) ![](https://github.com/J3LopezL/Imagenes/blob/main/Tabla.png) |
 
 ##
