@@ -5,7 +5,7 @@
 |-----------------|----------------------|
 | Nombre: | Buscar Álbum por Interprete. |
 | Descripción: | Como usuario registrado de la aplicación quisiera poder buscar un álbum con el nombre del interprete para obtener el listado de álbumes que me interesan. |
-| Criterios de aceptación: |* Como usuario registrado en el sistema puedo hacer la búsqueda de los álbumes registrado por el Interprete. <br>* Como usuario registrado en el sistema puedo hacer la búsqueda de los álbumes registrado por el interprete y los que además me han sido compartidos. <br>* Como usuario no registrado del sistema no tengo acceso a la búsqueda de álbumes por interprete.|
+| Criterios de aceptación: |* Como usuario registrado en el sistema puedo hacer la búsqueda de los álbumes registrados por el Interprete. <br>* Como usuario registrado en el sistema puedo hacer la búsqueda de los álbumes registrados por el interprete y los que además me han sido compartidos. <br>* Como usuario no registrado del sistema no tengo acceso a la búsqueda de álbumes por interprete.|
 | Mockups: |  |
 
 ##
