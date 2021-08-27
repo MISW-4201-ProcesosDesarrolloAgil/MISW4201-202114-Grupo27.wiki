@@ -1,7 +1,7 @@
 ## Historia de Usuario Detallada
 ### Autor: [J3LopezL](https://github.com/J3LopezL)
 
-| Identificador | LONIC-19 |
+| Identificador | LONIC-22 |
 |-----------------|----------------------|
 | Nombre: | Buscar Canción por Genero. |
 | Descripción: | Como usuario registrado de la aplicación quisiera poder buscar las canciones por genero para obtener un listado de canciones específicas. |
