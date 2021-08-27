@@ -26,7 +26,7 @@
 | [LONIC-18](Detalle-Historias-Usuario-18) | Buscar Álbum por Interprete. | Como usuario registrado de la aplicación quisiera poder buscar un álbum con el nombre del interprete para obtener el listado de álbumes que me interesan. | Equipo Scrum |
 | [LONIC-19](Detalle-Historias-Usuario-19) | Buscar Álbum por Genero. | Como usuario registrado de la aplicación quisiera poder buscar un álbum por genero para obtener el listado de álbumes que me interesan. | Equipo Scrum |
 | [LONIC-20](Detalle-Historias-Usuario-20) | Buscar Canción por Nombre. | Como usuario registrado de la aplicación quisiera poder buscar el nombre de una canción para no tener que revisar el listado de las canciones registradas. | Equipo Scrum |
-| [LONIC-21](Detalle-Historias-Usuario-21) | Buscar Canción por Interprete. | Como usuario registrado de la aplicación quisiera poder buscar las canciones poe el nombre del interprete para obtener el listado de canciones que quiero. | Equipo Scrum |
+| [LONIC-21](Detalle-Historias-Usuario-21) | Buscar Canción por Interprete. | Como usuario registrado de la aplicación quisiera poder buscar las canciones por el nombre del interprete para obtener el listado de canciones que quiero. | Equipo Scrum |
 | [LONIC-22](Detalle-Historias-Usuario-22) | Buscar Canción por Genero. | Como usuario registrado de la aplicación quisiera poder buscar las canciones por genero para obtener un listado de canciones específicas. | Equipo Scrum |
 
 ## Criterios para inspección del listado de historias de usuario.
