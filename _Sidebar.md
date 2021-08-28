@@ -15,7 +15,7 @@
 * [Historias de Usuario](Historias-Usuario)
 * [Mapa de Historias de Usuario](https://miro.com/app/board/o9J_l12-lug=/)
 * [Planning Poker](https://vimeo.com/593726188){:target="_blank":}
-* <a href="https://vimeo.com/593726188" target="_blank">Planning Poker]</a>
+* <a href="https://vimeo.com/593726188" target="_blank" rel="noopener"><span>Planning Poker</span> </a>
 ----------
 ### Arquitectura Sprint 1
 * [Historias de Usuario Sprint 1](Historias-Usuario-Sprint1)
