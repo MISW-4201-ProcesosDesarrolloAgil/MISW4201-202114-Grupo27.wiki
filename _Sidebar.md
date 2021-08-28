@@ -2,7 +2,7 @@
 #### Arquitectura Inicial
 * [Documento del Proyecto](Documento-Proyecto)
 * [Vista de Contexto](Modelo-Contexto)
-* [Vista de Componentes](Diagrama-Componentes)
+* [Vista de funcional](Diagrama-Componentes)
 * [Vista de Despliegue](Diagrama-Despliegue)
 * [Vista de Información](Diagrama-Clases)
 ----------
