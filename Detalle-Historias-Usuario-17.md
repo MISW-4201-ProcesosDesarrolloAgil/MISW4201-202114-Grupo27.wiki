@@ -10,10 +10,6 @@
 
 ##
 ## Criterios para inspección de historia de usuario detallada
-### Revisó:
-
-##
-## Criterios para inspección de historia de usuario detallada
 ### Revisó: Christian Loza Peralta
 
 | Criterios | Descripción | Observaciones |
