@@ -1,10 +1,10 @@
 ### Estrategia de Arquitectura
 #### Arquitectura Inicial
 * [Documento del Proyecto](Documento-Proyecto)
-* [Modelo de Contexto](Modelo-Contexto)
-* [Diagrama de Componentes](Diagrama-Componentes)
-* [Diagrama de Despliegue](Diagrama-Despliegue)
-* [Diagrama de Clases](Diagrama-Clases)
+* [Vista de Contexto](Modelo-Contexto)
+* [Vista de Componentes](Diagrama-Componentes)
+* [Vista de Despliegue](Diagrama-Despliegue)
+* [Vista de Información](Diagrama-Clases)
 ----------
 ### Desarrollo del Proyecto
 * [Flujo de Trabajo](Flujo-de-Trabajo)
