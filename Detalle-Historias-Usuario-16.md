@@ -4,7 +4,7 @@
 | Identificador | LONIC-16 |
 |-----------------|----------------------|
 | Nombre: | Priorizar Canciones. |
-| Descripción: | Como usuario registrado de la aplicación quisiera que las canciones marcadas como favoritas sean tenidas en cuenta en las búsquedas para que sean colocadas en los primeros puestos. |
+| Descripción: | Como usuario registrado de la aplicación quisiera que las canciones marcadas como favoritas sean priorizadas en las búsquedas. |
 | Criterios de aceptación: |* Como usuario registrado en el sistema puedo ver que mis canciones favoritas están en los primeros puestos cuando realizo una búsqueda por nombre. <br>* Como usuario registrado en el sistema puedo ver que mis canciones favoritas están en los primeros puestos cuando realizo una búsqueda por genero. <br>* Como usuario registrado en el sistema puedo ver que mis canciones favoritas están en los primeros puestos cuando realizo una búsqueda por interprete. <br>* Como usuario no registrado del sistema no tengo acceso a realizar búsquedas de canciones con prioridad de favoritas.|
 | Mockups: |  |
 
