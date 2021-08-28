@@ -1,6 +1,6 @@
 ### Estrategia de Arquitectura
 #### Arquitectura Inicial
-* [Documento del Proyecto](Documentop)
+* [Documento del Proyecto](Documento-Proyecto)
 * [Modelo de Contexto](Modelo-Contexto)
 * [Diagrama de Componentes](Diagrama-Componentes)
 * [Diagrama de Despliegue](Diagrama-Despliegue)
