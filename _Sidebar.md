@@ -4,6 +4,7 @@
 * [Modelo de Contexto](Modelo-Contexto)
 * [Diagrama de Componentes](Diagrama-Componentes)
 * [Diagrama de Despliegue](Diagrama-Despliegue)
+* [Diagrama de Clases](diagramaClases)
 ----------
 ### Desarrollo del Proyecto
 * [Flujo de Trabajo](Flujo-de-Trabajo)
