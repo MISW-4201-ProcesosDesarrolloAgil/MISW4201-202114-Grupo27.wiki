@@ -21,7 +21,3 @@
 * [Calculo Velocidad del Equipo]()
 * [Identificación de Riesgos]()
 * [Historias de Usuario Sprint 1](Historias-Usuario-Sprint1)
-
-----------
-### Apuntes
-* [Aspectos Generales](Aspectos-Generales)
