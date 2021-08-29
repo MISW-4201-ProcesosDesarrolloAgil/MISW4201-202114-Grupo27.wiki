@@ -18,6 +18,6 @@
 * [Planning Poker](https://vimeo.com/593726188)
 ----------
 ### Arquitectura Sprint 1
-* [Calculo Velocidad del Equipo]()
+* [Calculo Velocidad del Equipo](https://docs.google.com/spreadsheets/d/1wtYNT2jes4pE3MgP7hId6U9jluia9LXk/edit?usp=sharing&ouid=115333783029361980735&rtpof=true&sd=true)
 * [Identificación de Riesgos]()
 * [Historias de Usuario Sprint 1](Historias-Usuario-Sprint1)
