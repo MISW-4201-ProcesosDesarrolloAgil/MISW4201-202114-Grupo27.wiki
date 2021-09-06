@@ -22,3 +22,4 @@
 * [Identificación de Riesgos](https://docs.google.com/spreadsheets/d/119AfYqdFEMmy3A_tTNEGjI9VfaP91vJP/edit?usp=sharing&ouid=115333783029361980735&rtpof=true&sd=true)
 * [Historias de Usuario Sprint 1](Historias-Usuario-Sprint1)
 * [Daily 1](https://youtu.be/yXWFQDRXPk0)
+* [Daily 2](https://youtu.be/TiLjJ4kcLfk)
