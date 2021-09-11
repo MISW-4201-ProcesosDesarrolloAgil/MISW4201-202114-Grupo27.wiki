@@ -24,5 +24,4 @@
 * [Daily 1](https://youtu.be/yXWFQDRXPk0)
 * [Daily 2](https://youtu.be/TiLjJ4kcLfk)
 * [daily 3](https://youtu.be/dO16AGspQDg)
-* [Hello, world!](http://example.com/?target=_blank)
 * [Google](https://google.com target=_blank)
