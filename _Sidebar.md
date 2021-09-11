@@ -23,3 +23,4 @@
 * [Historias de Usuario Sprint 1](Historias-Usuario-Sprint1)
 * [Daily 1](https://youtu.be/yXWFQDRXPk0)
 * [Daily 2](https://youtu.be/TiLjJ4kcLfk)
+* [Daily 3](https://youtu.be/dO16AGspQDg)
