@@ -8,7 +8,7 @@
 ----------
 ### Desarrollo del Proyecto
 * [Flujo de Trabajo](Flujo-de-Trabajo)
-* [Tablero Canvas](https://miro.com/app/board/o9J_l109mBQ=/){:target='_blank'}
+* [Tablero Canvas](https://miro.com/app/board/o9J_l109mBQ=/)
 * [Roles Scrum](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo27/projects/1)
 * [Product Backlog](https://xforce-27.atlassian.net/jira/software/projects/XM/boards/1/backlog)
 ----------
@@ -23,4 +23,4 @@
 * [Historias de Usuario Sprint 1](Historias-Usuario-Sprint1)
 * [Daily 1](https://youtu.be/yXWFQDRXPk0)
 * [Daily 2](https://youtu.be/TiLjJ4kcLfk)
-* [Daily 3](https://youtu.be/dO16AGspQDg){:target="_blank"}
+* [daily 3](https://youtu.be/dO16AGspQDg){:target=_blank}
