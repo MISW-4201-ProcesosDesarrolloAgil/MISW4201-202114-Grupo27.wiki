@@ -25,7 +25,7 @@
 ### Daily meetings 
 * [Daily 1](https://youtu.be/yXWFQDRXPk0)
 * [Daily 2](https://youtu.be/TiLjJ4kcLfk)
-* [daily 3](https://youtu.be/dO16AGspQDg)
+* [Daily 3](https://youtu.be/dO16AGspQDg)
 
 ### Retrospectiva
-* [starfish](https://miro.com/app/board/o9J_lx1qk2g=/)
+* [Starfish](https://miro.com/app/board/o9J_lx1qk2g=/)
