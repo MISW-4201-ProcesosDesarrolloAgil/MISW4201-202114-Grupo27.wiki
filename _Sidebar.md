@@ -30,7 +30,9 @@
 * [Daily 4](https://youtu.be/ALvPljVmIQs)
 * [Demo]()
 ### Retrospectiva
-* [Starfish](https://miro.com/app/board/o9J_lx1qk2g=/)
+* [Starfish Miro](https://miro.com/app/board/o9J_lx1qk2g=/)
+* [Starfish Video](https://youtu.be/mL3zsj2WAdk)
+
 ## Sprint 2
 ### Documentos
 * [Product Backlog](https://procesos-agiles-test.atlassian.net/jira/software/projects/LONIC/boards/26/backlog)
