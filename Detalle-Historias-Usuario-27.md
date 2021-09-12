@@ -4,7 +4,7 @@
 | Identificador | LONIC-27 |
 |-----------------|----------------------|
 | Nombre: | Logo |
-| Descripción: | Como usuario registrado de la aplicación quisiera que la página tenga un logo que la identifique y genere recordación para que al verlo me recuerde la aplicación, mis canciones y amigos. |
+| Descripción: | Como usuario registrado del sistema quisiera que la página tenga un logo que la identifique y genere recordación para que al verlo me recuerde la aplicación, mis canciones y amigos. |
 | Criterios de aceptación: |* Tiene una imagen que representa el logo de la aplicación. <br>* La imagen debe estar en el icono de la aplicación. <br>* La imagen debe estar en el encabezado de la aplicación. |
 | Mockups: | ![](https://github.com/J3LopezL/Imagenes/blob/main/Lonic.png) ![](https://github.com/J3LopezL/Imagenes/blob/main/Logo1.png)|
 

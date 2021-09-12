@@ -4,9 +4,9 @@
 | Identificador | LONIC-13 |
 |-----------------|----------------------|
 | Nombre: | Calificar Comentario. |
-| Descripción: | Como usuario registrado de la aplicación quisiera poder calificar los comentarios que otros usuarios hacen para para tener un record de los mejores comentarios. |
-| Criterios de aceptación: |* Como usuario registrado en el sistema puede calificar los comentarios que le han otros usuarios. <br>* Como usuario registrado en el sistema tiene permisos para guardar la calificación realizada a los comentarios que hecho a las canciones que le han compartido. <br>* Como usuario no registrado del sistema no puede calificar comentarios de las canciones compartidas por los usuarios.|
-| Mockups: |  |
+| Descripción: | Como usuario registrado del sistema quisiera poder calificar los comentarios que otros usuarios hacen para para tener un record de los mejores comentarios. |
+| Criterios de aceptación: |* Como usuario registrado del sistema puedo calificar los comentarios que le han otros usuarios. <br>* Como usuario registrado del sistema tengo permisos para guardar la calificación realizada a los comentarios que hecho a las canciones que le han compartido. <br>* Como usuario no registrado del sistema no puede calificar comentarios de las canciones compartidas por los usuarios.|
+| Mockups: | |
 
 ##
 ## Criterios para inspección de historia de usuario detallada

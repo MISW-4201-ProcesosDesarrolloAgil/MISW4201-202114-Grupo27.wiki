@@ -4,9 +4,9 @@
 | Identificador | LONIC-17 |
 |-----------------|----------------------|
 | Nombre: | Buscar Álbum por Nombre. |
-| Descripción: | Como usuario registrado de la aplicación quisiera poder buscar el nombre de un álbum para no tener que revisar el listado de los álbumes registrados. |
-| Criterios de aceptación: |* Como usuario registrado en el sistema puedo hacer la búsqueda de los álbumes registrado por el nombre. <br>* Como usuario registrado en el sistema puedo hacer la búsqueda de los álbumes registrado por el nombre e incluye los que me han sido compartidos. <br>* Como usuario no registrado del sistema no tengo acceso a la búsqueda de álbumes por nombre.|
-| Mockups: |  |
+| Descripción: | Como usuario registrado del sistema quisiera poder buscar el nombre de un álbum para no tener que revisar el listado de los álbumes registrados. |
+| Criterios de aceptación: |* Como usuario registrado del sistema puedo hacer la búsqueda de los álbumes registrado por el nombre. <br>* Como usuario registrado del sistema puedo hacer la búsqueda de los álbumes registrado por el nombre e incluye los que me han sido compartidos. <br>* Como usuario no registrado del sistema no tengo acceso a la búsqueda de álbumes por nombre.|
+| Mockups: | |
 
 ##
 ## Criterios para inspección de historia de usuario detallada

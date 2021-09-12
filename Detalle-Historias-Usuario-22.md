@@ -4,9 +4,9 @@
 | Identificador | LONIC-22 |
 |-----------------|----------------------|
 | Nombre: | Buscar Canción por Genero. |
-| Descripción: | Como usuario registrado de la aplicación quisiera poder buscar las canciones por genero para obtener un listado de canciones específicas. |
-| Criterios de aceptación: |* Como usuario registrado en el sistema puedo hacer la búsqueda de las canciones registradas por el Genero. <br>* Como usuario registrado en el sistema puedo hacer la búsqueda de las canciones registradas por el Genero e incluye las que me han sido compartidas. <br>* Como usuario no registrado del sistema no tengo acceso a la búsqueda de canciones por Genero.|
-| Mockups: |  |
+| Descripción: | Como usuario registrado del sistema quisiera poder buscar las canciones por genero para obtener un listado de canciones específicas. |
+| Criterios de aceptación: |* Como usuario registrado del sistema puedo hacer la búsqueda de las canciones registradas por el Genero. <br>* Como usuario registrado del sistema puedo hacer la búsqueda de las canciones registradas por el Genero e incluye las que me han sido compartidas. <br>* Como usuario no registrado del sistema no tengo acceso a la búsqueda de canciones por Genero.|
+| Mockups: | |
 
 ##
 ## Criterios para inspección de historia de usuario detallada

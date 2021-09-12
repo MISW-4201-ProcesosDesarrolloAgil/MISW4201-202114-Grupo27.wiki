@@ -4,8 +4,8 @@
 | Identificador | LONIC-36 |
 |-----------------|----------------------|
 | Nombre: | Información del Usuario en el Encabezado |
-| Descripción: | Como usuario Autorizado de la Aplicación quisiera tener mi información del perfil en el encabezado de la página para ver la calificación que me han dado por los comentarios que he hecho. |
-| Criterios de aceptación: |* Como usuario registrado del sistema puedo evidenciar mi información del perfil en la parte derecha del encabezado de la página. <br>* Como usuario registrado del sistema puedo ver una avatar junto con la información de mi usuario. <br>* Como usuario registrado del sistema puedo observar que la información del perfil se actualiza correctamente. <br>* Como usuario no registrado en el sistema no puedo observar datos específicos del perfil en el encabezado.|
+| Descripción: | Como usuario registrado del sistema quisiera tener mi información del perfil en el encabezado de la página para ver la calificación que me han dado por los comentarios que he hecho. |
+| Criterios de aceptación: |* Como usuario registrado del sistema puedo evidenciar mi información del perfil en la parte derecha del encabezado de la página. <br>* Como usuario registrado del sistema puedo ver una avatar junto con la información de mi usuario. <br>* Como usuario registrado del sistema puedo observar que la información del perfil se actualiza correctamente. <br>* Como usuario no registrado del sistema no puedo observar datos específicos del perfil en el encabezado.|
 | Mockups: | ![](https://github.com/J3LopezL/Imagenes/blob/main/lonic-perfil.png) |
 
 ##

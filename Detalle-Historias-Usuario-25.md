@@ -4,7 +4,7 @@
 | Identificador | LONIC-25 |
 |-----------------|----------------------|
 | Nombre: | Utilizar Paleta de Colores. |
-| Descripción: | Como usuario registrado de la aplicación quisiera que utilizara su propia paleta de colores distintiva de la página para que sea recordada visualmente por los usuarios. |
+| Descripción: | Como usuario registrado del sistema quisiera que utilizara su propia paleta de colores distintiva de la página para que sea recordada visualmente por los usuarios. |
 | Criterios de aceptación: | * Las vistas de la aplicación utilizan los colores establecidos.<br> * Las tablas utilizan el estilo "table-striped" de bootstrap.<br>* La letra es de color blanco o negro de acuerdo al fondo.<br>* Los colores empleados en la página son: #232323, #530000, #D69778, #F1C188, #0056D8, #FFFFFF o #000000. |
 | Mockups: | ![](https://github.com/J3LopezL/Imagenes/blob/main/Paleta.png) |
 

@@ -4,7 +4,7 @@
 | Identificador | LONIC-28 |
 |-----------------|----------------------|
 | Nombre: | Banner |
-| Descripción: | Como usuario registrado de la aplicación quisiera que tenga un banner que sirva para colocar información a los usuarios e invitarlos a utilizar el sitio. |
+| Descripción: | Como usuario registrado del sistema quisiera que tenga un banner que sirva para colocar información a los usuarios e invitarlos a utilizar el sitio. |
 | Criterios de aceptación: |* Existe una sección del encabezado de la página para compartir información usada como banner. <br>* La información del banner cambia según la medida de tiempo acordada. <br>* Se puede colocar texto e imágenes en esta sección.|
 | Mockups: | ![](https://github.com/J3LopezL/Imagenes/blob/main/lonic-28.png) |
 

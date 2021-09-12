@@ -4,9 +4,9 @@
 | Identificador | LONIC-20 |
 |-----------------|----------------------|
 | Nombre: | Buscar Canción por Nombre. |
-| Descripción: | Como usuario registrado de la aplicación quisiera poder buscar el nombre de una canción para no tener que revisar el listado de las canciones registradas. |
-| Criterios de aceptación: |* Como usuario registrado en el sistema puedo hacer la búsqueda de las canciones registradas por el nombre. <br>* Como usuario registrado en el sistema puedo hacer la búsqueda de las canciones registradas por el nombre e incluye las que me han sido compartidas. <br>* Como usuario no registrado del sistema no tengo acceso a la búsqueda de canciones por nombre.|
-| Mockups: |  |
+| Descripción: | Como usuario registrado del sistema quisiera poder buscar el nombre de una canción para no tener que revisar el listado de las canciones registradas. |
+| Criterios de aceptación: |* Como usuario registrado del sistema puedo hacer la búsqueda de las canciones registradas por el nombre. <br>* Como usuario registrado del sistema puedo hacer la búsqueda de las canciones registradas por el nombre e incluye las que me han sido compartidas. <br>* Como usuario no registrado del sistema no tengo acceso a la búsqueda de canciones por nombre.|
+| Mockups: | |
 
 ##
 ## Criterios para inspección de historia de usuario detallada

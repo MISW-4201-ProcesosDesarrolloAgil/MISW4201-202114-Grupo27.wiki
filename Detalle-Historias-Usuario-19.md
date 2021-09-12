@@ -4,9 +4,9 @@
 | Identificador | LONIC-19 |
 |-----------------|----------------------|
 | Nombre: | Buscar Álbum por Genero. |
-| Descripción: | Como usuario registrado de la aplicación quisiera poder buscar un álbum por genero para obtener el listado de álbumes que me interesan. |
-| Criterios de aceptación: |* Como usuario registrado en el sistema puedo hacer la búsqueda de los álbumes registrados por el Genero. <br>* Como usuario registrado en el sistema puedo hacer la búsqueda de los álbumes registrados por el Genero e incluye los que me han sido compartidos. <br>* Como usuario no registrado del sistema no tengo acceso a la búsqueda de álbumes por Genero.|
-| Mockups: |  |
+| Descripción: | Como usuario registrado del sistema quisiera poder buscar un álbum por genero para obtener el listado de álbumes que me interesan. |
+| Criterios de aceptación: |* Como usuario registrado del sistema puedo hacer la búsqueda de los álbumes registrados por el Genero. <br>* Como usuario registrado del sistema puedo hacer la búsqueda de los álbumes registrados por el Genero e incluye los que me han sido compartidos. <br>* Como usuario no registrado del sistema no tengo acceso a la búsqueda de álbumes por Genero.|
+| Mockups: | |
 
 ##
 ## Criterios para inspección de historia de usuario detallada

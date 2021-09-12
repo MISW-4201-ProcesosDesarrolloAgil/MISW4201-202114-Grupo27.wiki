@@ -4,9 +4,9 @@
 | Identificador | LONIC-21 |
 |-----------------|----------------------|
 | Nombre: | Buscar Canción por Interprete. |
-| Descripción: | Como usuario registrado de la aplicación quisiera poder buscar las canciones por el nombre del interprete para obtener el listado de canciones que quiero. |
-| Criterios de aceptación: |* Como usuario registrado en el sistema puedo hacer la búsqueda de las canciones registradas por el Interprete. <br>* Como usuario registrado en el sistema puedo hacer la búsqueda de las canciones registradas por el interprete y las que además me han sido compartidas. <br>* Como usuario no registrado del sistema no tengo acceso a la búsqueda de canciones por interprete.|
-| Mockups: |  |
+| Descripción: | Como usuario registrado del sistema quisiera poder buscar las canciones por el nombre del interprete para obtener el listado de canciones que quiero. |
+| Criterios de aceptación: |* Como usuario registrado del sistema puedo hacer la búsqueda de las canciones registradas por el Interprete. <br>* Como usuario registrado del sistema puedo hacer la búsqueda de las canciones registradas por el interprete y las que además me han sido compartidas. <br>* Como usuario no registrado del sistema no tengo acceso a la búsqueda de canciones por interprete.|
+| Mockups: | |
 
 ##
 ## Criterios para inspección de historia de usuario detallada
