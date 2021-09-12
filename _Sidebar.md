@@ -27,7 +27,7 @@
 * [Daily 1](https://youtu.be/yXWFQDRXPk0)
 * [Daily 2](https://youtu.be/TiLjJ4kcLfk)
 * [Daily 3](https://youtu.be/dO16AGspQDg)
-* [Daily 4]()
+* [Daily 4](https://youtu.be/ALvPljVmIQs)
 * [Demo]()
 ### Retrospectiva
 * [Starfish](https://miro.com/app/board/o9J_lx1qk2g=/)
