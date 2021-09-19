@@ -31,6 +31,7 @@
 * [Daily 3](https://youtu.be/dO16AGspQDg)
 * [Daily 4](https://youtu.be/ALvPljVmIQs)
 * [Daily 5](https://youtu.be/ALvPljVmIQs)
+* [Daily 6](https://youtu.be/ALvPljVmIQs)
 * [Demo]()
 ### Retrospectiva
 * [Starfish Miro](https://miro.com/app/board/o9J_lx1qk2g=/)
