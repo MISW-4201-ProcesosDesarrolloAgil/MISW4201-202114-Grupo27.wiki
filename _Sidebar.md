@@ -38,7 +38,7 @@
 ## Sprint 2
 ### Documentos
 * [Product Backlog](https://procesos-agiles-test.atlassian.net/jira/software/projects/LONIC/boards/26/backlog)
-* [Calculo Velocidad del Equipo](https://uniandes-my.sharepoint.com/:x:/r/personal/jl_lopez77_uniandes_edu_co/Documents/MISW-DA-CalculoVelocidad.xlsx?d=wc7b6f54a7cdf4531b00e7bf52355233a&csf=1&web=1&e=L5Ugkf)
+* [Calculo Velocidad del Equipo](https://uniandes-my.sharepoint.com/:x:/r/personal/jl_lopez77_uniandes_edu_co/Documents/MISW-DA-CalculoVelocidad.xlsx?d=w194d6170de4c46d5a81dc5691e528115&csf=1&web=1&e=Olhj3J)
 * [Identificación de Riesgos]()
 * [Historias de Usuario Sprint 2](Historias-Usuario-Sprint2)
 
