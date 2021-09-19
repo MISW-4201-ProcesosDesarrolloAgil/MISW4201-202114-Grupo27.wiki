@@ -5,13 +5,15 @@
 * [Vista de funcional](Diagrama-Componentes)
 * [Vista de Despliegue](Diagrama-Despliegue)
 * [Vista de Información](Diagrama-Clases)
-----------
+
+
 ### Desarrollo del Proyecto
 * [Flujo de Trabajo](Flujo-de-Trabajo)
 * [Tablero Canvas](https://miro.com/app/board/o9J_l109mBQ=/)
 * [Roles Scrum](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo27/projects/1)
 * [Product Backlog](https://xforce-27.atlassian.net/jira/software/projects/XM/boards/1/backlog)
-----------
+
+
 ### Historias de Usuario
 * [Historias de Usuario](Historias-Usuario)
 * [Mapa de Historias de Usuario](https://miro.com/app/board/o9J_l12-lug=/)
@@ -32,7 +34,7 @@
 ### Retrospectiva
 * [Starfish Miro](https://miro.com/app/board/o9J_lx1qk2g=/)
 * [Starfish Video](https://youtu.be/mL3zsj2WAdk)
-
+------------
 ## Sprint 2
 ### Documentos
 * [Product Backlog](https://procesos-agiles-test.atlassian.net/jira/software/projects/LONIC/boards/26/backlog)
