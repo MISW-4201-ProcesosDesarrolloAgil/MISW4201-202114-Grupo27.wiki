@@ -30,8 +30,7 @@
 * [Daily 2](https://youtu.be/TiLjJ4kcLfk)
 * [Daily 3](https://youtu.be/dO16AGspQDg)
 * [Daily 4](https://youtu.be/ALvPljVmIQs)
-* [Daily 5](https://youtu.be/ALvPljVmIQs)
-* [Daily 6](https://youtu.be/Fr9zX73V9W4)
+
 * [Demo]()
 ### Retrospectiva
 * [Starfish Miro](https://miro.com/app/board/o9J_lx1qk2g=/)
@@ -44,8 +43,8 @@
 * [Historias de Usuario Sprint 2](https://procesos-agiles-test.atlassian.net/jira/software/projects/LONIC/boards/26/backlog)
 
 ### Daily meetings 
-* [Daily 1]()
-* [Daily 2]()
+* [Daily 1](https://youtu.be/ALvPljVmIQs)
+* [Daily 2](https://youtu.be/Fr9zX73V9W4)
 * [Daily 3]()
 * [Daily 4]()
 * [Demo]()
