@@ -1,4 +1,4 @@
-## Bad Smells identificados
+## Bad Smells
 
 **1. Código duplicado**
 
@@ -10,4 +10,7 @@ Se identificó que el componente referente al menu se encontraba duplicado.
 
 **2. Estructura del proyecto en FrontEnd**
 
-3. 
+### Antes
+![image](https://user-images.githubusercontent.com/43832586/134231172-19efc8d8-997d-4e42-9741-126eeacd9df1.png)
+### Después
+![image](https://user-images.githubusercontent.com/43832586/134231978-d12f3e1f-9083-439b-81f3-cc8bc726b50c.png)
