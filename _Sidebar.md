@@ -44,7 +44,7 @@
 * [Refactoring]
 
 ### Daily meetings 
-* [Daily 1]()
+* [Daily 1](https://youtu.be/aT0pm1OmKV4)
 * [Daily 2](https://youtu.be/Fr9zX73V9W4)
 * [Daily 3]()
 * [Daily 4]()
