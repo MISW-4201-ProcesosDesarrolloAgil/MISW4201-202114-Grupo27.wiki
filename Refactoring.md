@@ -9,7 +9,7 @@ Se identificó que el componente referente al menu se encontraba duplicado.
 ![image](https://user-images.githubusercontent.com/43832586/134218700-2261aba7-c32e-4d98-8e20-2f95fa30c00b.png)
 
 **2. Estructura del proyecto en FrontEnd**
-
+Como parte del refactor, quisimos incluir la restructuración del proyecto Frontend ya que en el proceso de implementación de nuevas historias de usuario no era claro donde incluir nuevos componentes de acuerdo a su uso o resposabilidad:
 ### Antes
 ![image](https://user-images.githubusercontent.com/43832586/134231978-d12f3e1f-9083-439b-81f3-cc8bc726b50c.png)
 
