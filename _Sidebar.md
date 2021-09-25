@@ -46,6 +46,6 @@
 ### Daily meetings 
 * [Daily 1](https://youtu.be/aT0pm1OmKV4)
 * [Daily 2](https://youtu.be/Fr9zX73V9W4)
-* [Daily 3](https://uniandes-my.sharepoint.com/:v:/g/personal/mi_vargasl_uniandes_edu_co/EZUtPe8P7TZHtVY5Dk8eUZkBXQ7yFZt4tiyeQ9PKv0EkNQ)
+* [Daily 3](https://youtu.be/4yu1k-eYCio)
 * [Daily 4]()
 * [Demo]()
