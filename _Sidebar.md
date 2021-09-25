@@ -41,7 +41,7 @@
 * [Product Backlog](https://procesos-agiles-test.atlassian.net/jira/software/projects/LONIC/boards/26/backlog)
 * [Calculo Velocidad del Equipo](https://uniandes-my.sharepoint.com/:x:/r/personal/jl_lopez77_uniandes_edu_co/Documents/MISW-DA-CalculoVelocidad.xlsx?d=w194d6170de4c46d5a81dc5691e528115&csf=1&web=1&e=Olhj3J)
 * [Historias de Usuario Sprint 2](https://procesos-agiles-test.atlassian.net/jira/software/projects/LONIC/boards/26/backlog)
-* [Refactoring]()
+* [Refactoring](Refactoring)
 
 ### Daily meetings 
 * [Daily 1](https://youtu.be/aT0pm1OmKV4)
