@@ -47,7 +47,7 @@
 * [Daily 1](https://youtu.be/aT0pm1OmKV4)
 * [Daily 2](https://youtu.be/Fr9zX73V9W4)
 * [Daily 3](https://youtu.be/4yu1k-eYCio)
-* [Daily 4]()
+* [Daily 4](https://youtu.be/OG_hBqXvqu0)
 * [Demo](https://youtu.be/C--JczfEVrc)
 
 ### Retrospectiva
