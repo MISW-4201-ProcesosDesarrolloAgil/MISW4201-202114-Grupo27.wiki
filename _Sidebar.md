@@ -49,3 +49,7 @@
 * [Daily 3](https://youtu.be/4yu1k-eYCio)
 * [Daily 4]()
 * [Demo](https://youtu.be/C--JczfEVrc)
+
+### Retrospectiva
+* [board Miro](https://miro.com/app/board/o9J_lu4Bg50=/)
+* [video]()
