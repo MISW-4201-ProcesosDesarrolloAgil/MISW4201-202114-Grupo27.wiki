@@ -52,4 +52,4 @@
 
 ### Retrospectiva
 * [board Miro](https://miro.com/app/board/o9J_lu4Bg50=/)
-* [video]()
+* [video](https://www.youtube.com/watch?v=2GIPY4hrnQY)
